@@ -1,0 +1,511 @@
+{
+  "507884": {
+    "package": "slake-decoding-arcd-fa2.zip",
+    "package_sha256": "3b50c02a0337147b70cdbcb865e7fc49fd966c07938741adcf348fa50e528e72",
+    "package_prefix": "",
+    "manifest": "manifests/507884.sha256",
+    "manifest_sha256": "9192a65239c947467b4e0f1c3c31b5163a1406bd71f9260e480cccaef3fcaea9",
+    "source_members": {
+      "OPERA-LICENSE": {
+        "path": "runner/OPERA-LICENSE",
+        "sha256": "bcabcd2b93646bf4afa02d69af3a769b183bfb87462ed7e840d892a85fda9ae6"
+      },
+      "appendix_protocol.py": {
+        "path": "runner/appendix_protocol.py",
+        "sha256": "148803b14480907733225adcfc82843e782181d66b6606337f85599374f92f1c"
+      },
+      "arcd_fa2.py": {
+        "path": "runner/arcd_fa2.py",
+        "sha256": "2184cc482111bdf4b5c5aabf47b6d1deb0a21435d5eecc5f7c3edc8e54ecece1"
+      },
+      "arcd_fa2_reference.json": {
+        "path": "runner/arcd_fa2_reference.json",
+        "sha256": "ba1cbb2eda656ff0a3deb4fbca41f59b4958a14d3c35881240602b83d4a80468"
+      },
+      "decoders.py": {
+        "path": "runner/decoders.py",
+        "sha256": "be91dd7fe6731fbc284ebf61ae32362b864dc02a88f7c529614197049c132e4f"
+      },
+      "experiment.py": {
+        "path": "runner/experiment.py",
+        "sha256": "f1f7e51e5cc5dc21ce02ff8ba5186b3376578d3b39d7c5d3d0f7cec2b37012aa"
+      },
+      "job.sh": {
+        "path": "runner/job.sh",
+        "sha256": "5f6b5c9be7c565ae68a6cfba593e9cde6f395388a77c06413a3adab017330a9d"
+      },
+      "opera.py": {
+        "path": "runner/opera.py",
+        "sha256": "7a6e8ef05deba46c431a3b5a56960843c052dc7fe44a137d2ba71bdea61ccf25"
+      },
+      "paper_protocol.py": {
+        "path": "runner/paper_protocol.py",
+        "sha256": "b3873abdee8cbfa757aa22c385dee4276ba465d6e485ace09d5b8d73cb2a3fcc"
+      },
+      "run.sh": {
+        "path": "runner/run.sh",
+        "sha256": "2aa2fb311d74cd3bc9408a5c40217be5689b216b8013473722d3984243ba77ae"
+      },
+      "submit.py": {
+        "path": "runner/submit.py",
+        "sha256": "59f040d8e64b69bf5d6eb3d766a735e9a528f828f1523c9c8e56e9803d33da2e"
+      },
+      "upstream.json": {
+        "path": "runner/upstream.json",
+        "sha256": "01566355b9b4fa7dbfeaa48b6c1dddf899d78057260f406a7f1776d0e128bfa3"
+      },
+      "verify_download.py": {
+        "path": "runner/verify_download.py",
+        "sha256": "9d766acf16e3cc94950d163752941f6f027a01075cb2d4a9ed94f03be5e1efcb"
+      }
+    },
+    "external_members": {
+      "paper_506523.json": "d8e31f151f5013a60599647ba2249f6b8838843a289bdef37dd215775bf17861",
+      "paper_roi.zip": "474a7660cd4170c27da58a4b9ca2c5aa8778cdb474bdc782defa5031fda524c0",
+      "paper_subset.json": "8466600e8049287e01001e6b5830244f6dafb2ed1427cbeb3351e3e96e6d3e74"
+    }
+  },
+  "506838": {
+    "package": "slake-decoding-arcd-opera.zip",
+    "package_sha256": "e5eca63d90b9db629b9689dd7f7bd56baf7e78b694fa798884d28f56a0cb15c9",
+    "package_prefix": "",
+    "manifest": "manifests/506838.sha256",
+    "manifest_sha256": "75ce9fa9646dfacb95c28608e523de5d640a699777ca426b0e27ccda9db45532",
+    "source_members": {
+      "OPERA-LICENSE": {
+        "path": "runner/OPERA-LICENSE",
+        "sha256": "bcabcd2b93646bf4afa02d69af3a769b183bfb87462ed7e840d892a85fda9ae6"
+      },
+      "appendix_protocol.py": {
+        "path": "runner/appendix_protocol.py",
+        "sha256": "148803b14480907733225adcfc82843e782181d66b6606337f85599374f92f1c"
+      },
+      "decoders.py": {
+        "path": "versions/506838/decoders.py",
+        "sha256": "3861c454cdc191227b47360d95b139b4aba37a542e6a8de595e6e00dc7042565"
+      },
+      "experiment.py": {
+        "path": "versions/506838/experiment.py",
+        "sha256": "24e8e7c32f82f1042906c3b811ef3f85da9232c537ae1b047599a066c011e809"
+      },
+      "followup.py": {
+        "path": "runner/followup.py",
+        "sha256": "c827b6090600c639a48def96539349ba04abca8be9716e1ddd1e7ca3901173ea"
+      },
+      "followup_reference.json": {
+        "path": "runner/followup_reference.json",
+        "sha256": "ef76791bf55d361dbc0d9e4a63c97e34c1001d5313559aa91bbd3e161e59fa5a"
+      },
+      "job.sh": {
+        "path": "runner/job.sh",
+        "sha256": "5f6b5c9be7c565ae68a6cfba593e9cde6f395388a77c06413a3adab017330a9d"
+      },
+      "opera.py": {
+        "path": "runner/opera.py",
+        "sha256": "7a6e8ef05deba46c431a3b5a56960843c052dc7fe44a137d2ba71bdea61ccf25"
+      },
+      "paper_protocol.py": {
+        "path": "runner/paper_protocol.py",
+        "sha256": "b3873abdee8cbfa757aa22c385dee4276ba465d6e485ace09d5b8d73cb2a3fcc"
+      },
+      "run.sh": {
+        "path": "runner/run.sh",
+        "sha256": "2aa2fb311d74cd3bc9408a5c40217be5689b216b8013473722d3984243ba77ae"
+      },
+      "submit.py": {
+        "path": "versions/506838/submit.py",
+        "sha256": "6fe71d95609d95f26bd763795b9c89b06c4ca7baa8ddc32639ba8cfec9cf73d0"
+      },
+      "upstream.json": {
+        "path": "runner/upstream.json",
+        "sha256": "01566355b9b4fa7dbfeaa48b6c1dddf899d78057260f406a7f1776d0e128bfa3"
+      },
+      "verify_download.py": {
+        "path": "versions/506838/verify_download.py",
+        "sha256": "97d8705599a6a24ebe618c3db6472699653735ea84d7d0b9de72a825653bddbb"
+      }
+    },
+    "external_members": {
+      "paper_506523.json": "d8e31f151f5013a60599647ba2249f6b8838843a289bdef37dd215775bf17861",
+      "paper_roi.zip": "474a7660cd4170c27da58a4b9ca2c5aa8778cdb474bdc782defa5031fda524c0",
+      "paper_subset.json": "8466600e8049287e01001e6b5830244f6dafb2ed1427cbeb3351e3e96e6d3e74"
+    }
+  },
+  "506729": {
+    "package": "slake-decoding-cast-temporal-on.zip",
+    "package_sha256": "35296f7fe83061f84fef056f74deb21c987c45d87766ff1805b347f52c3f57b8",
+    "package_prefix": "",
+    "manifest": "manifests/506729.sha256",
+    "manifest_sha256": "4c6532a4abc1d4f0bb3c334929f338837599f41d90587ea80cc17b338f275951",
+    "source_members": {
+      "OPERA-LICENSE": {
+        "path": "runner/OPERA-LICENSE",
+        "sha256": "bcabcd2b93646bf4afa02d69af3a769b183bfb87462ed7e840d892a85fda9ae6"
+      },
+      "appendix_protocol.py": {
+        "path": "runner/appendix_protocol.py",
+        "sha256": "148803b14480907733225adcfc82843e782181d66b6606337f85599374f92f1c"
+      },
+      "cast_temporal.py": {
+        "path": "runner/cast_temporal.py",
+        "sha256": "767afec655e3116d50517856ce4ed5874792fd433d2abf20fec44ad085bc30ce"
+      },
+      "cast_temporal_sources.json": {
+        "path": "runner/cast_temporal_sources.json",
+        "sha256": "185d5cdc012b560ae5d616d5227059be2fe5564fd9b783c33dbf5b4ceee5d585"
+      },
+      "decoders.py": {
+        "path": "versions/506838/decoders.py",
+        "sha256": "3861c454cdc191227b47360d95b139b4aba37a542e6a8de595e6e00dc7042565"
+      },
+      "experiment.py": {
+        "path": "versions/506729/experiment.py",
+        "sha256": "6ce6118cc394ce0ef787429e150cab01d2e8230aa4b7ae7e9d040e500ea09887"
+      },
+      "job.sh": {
+        "path": "runner/job.sh",
+        "sha256": "5f6b5c9be7c565ae68a6cfba593e9cde6f395388a77c06413a3adab017330a9d"
+      },
+      "opera.py": {
+        "path": "versions/506729/opera.py",
+        "sha256": "d7558afb16e686c654c429c1bda4258751a30fc0e5614d0a7c8544d3162b9000"
+      },
+      "paper_protocol.py": {
+        "path": "runner/paper_protocol.py",
+        "sha256": "b3873abdee8cbfa757aa22c385dee4276ba465d6e485ace09d5b8d73cb2a3fcc"
+      },
+      "run.sh": {
+        "path": "runner/run.sh",
+        "sha256": "2aa2fb311d74cd3bc9408a5c40217be5689b216b8013473722d3984243ba77ae"
+      },
+      "submit.py": {
+        "path": "versions/506729/submit.py",
+        "sha256": "38059c75f4e26fe6bb6f7056625e9c3135d668d7878fa45d28e045c49e96e4ee"
+      },
+      "upstream.json": {
+        "path": "runner/upstream.json",
+        "sha256": "01566355b9b4fa7dbfeaa48b6c1dddf899d78057260f406a7f1776d0e128bfa3"
+      },
+      "verify_download.py": {
+        "path": "versions/506729/verify_download.py",
+        "sha256": "01200fdc1f7fa62d37c8379261c2a9a939aeb65fa220041c20950df62b87cc76"
+      }
+    },
+    "external_members": {
+      "CAST_TEMPORAL_ON_RUNBOOK.md": "680e24a49787a43ca909d91070a98e76039e537a3f49cccac2818dc0742a0f81"
+    }
+  },
+  "506573": {
+    "package": "slake-decoding-paper-full-reuse-roihashfix.zip",
+    "package_sha256": "eb626b1fe5a365503fe0b5a6cfe60c29a4ffea8fe03ce22a73211c59a7141051",
+    "package_prefix": "",
+    "manifest": "manifests/506573.sha256",
+    "manifest_sha256": "c45d541ba80e25d86577f9174fb97db4b8e48a1c511c9a8d044b5245c221ec0f",
+    "source_members": {
+      "OPERA-LICENSE": {
+        "path": "runner/OPERA-LICENSE",
+        "sha256": "bcabcd2b93646bf4afa02d69af3a769b183bfb87462ed7e840d892a85fda9ae6"
+      },
+      "appendix_protocol.py": {
+        "path": "runner/appendix_protocol.py",
+        "sha256": "148803b14480907733225adcfc82843e782181d66b6606337f85599374f92f1c"
+      },
+      "decoders.py": {
+        "path": "versions/506838/decoders.py",
+        "sha256": "3861c454cdc191227b47360d95b139b4aba37a542e6a8de595e6e00dc7042565"
+      },
+      "experiment.py": {
+        "path": "versions/506573/experiment.py",
+        "sha256": "3b388e28596e0a09e0a59b19cfab3893a7f026891099b2111f41a4687e116047"
+      },
+      "job.sh": {
+        "path": "runner/job.sh",
+        "sha256": "5f6b5c9be7c565ae68a6cfba593e9cde6f395388a77c06413a3adab017330a9d"
+      },
+      "opera.py": {
+        "path": "versions/506729/opera.py",
+        "sha256": "d7558afb16e686c654c429c1bda4258751a30fc0e5614d0a7c8544d3162b9000"
+      },
+      "paper_protocol.py": {
+        "path": "runner/paper_protocol.py",
+        "sha256": "b3873abdee8cbfa757aa22c385dee4276ba465d6e485ace09d5b8d73cb2a3fcc"
+      },
+      "run.sh": {
+        "path": "runner/run.sh",
+        "sha256": "2aa2fb311d74cd3bc9408a5c40217be5689b216b8013473722d3984243ba77ae"
+      },
+      "submit.py": {
+        "path": "versions/506573/submit.py",
+        "sha256": "38852788acdd3d54eb3fb44894a53c45abe87a9668c18c2d3816956d6629a3d8"
+      },
+      "upstream.json": {
+        "path": "runner/upstream.json",
+        "sha256": "01566355b9b4fa7dbfeaa48b6c1dddf899d78057260f406a7f1776d0e128bfa3"
+      },
+      "verify_download.py": {
+        "path": "versions/506573/verify_download.py",
+        "sha256": "8df646cdcef8758f8099ab65cb398bc8a1b74eeaee441914891a8edb20c5d1d0"
+      }
+    },
+    "external_members": {
+      "PAPER_FULL_REUSE_RUNBOOK.md": "51746535bde9aa97cf82102da9319bc02358ae201ec09a88c7f2e4e631290db6",
+      "appendix_subset.json": "766c3827d297cf92d46899724f97e5ac25a3b970d66fa985d92ebfb815239026",
+      "paper_506523.json": "d8e31f151f5013a60599647ba2249f6b8838843a289bdef37dd215775bf17861",
+      "paper_roi.zip": "474a7660cd4170c27da58a4b9ca2c5aa8778cdb474bdc782defa5031fda524c0",
+      "paper_subset.json": "8466600e8049287e01001e6b5830244f6dafb2ed1427cbeb3351e3e96e6d3e74"
+    }
+  },
+  "506523": {
+    "package": "slake-decoding-paper.zip",
+    "package_sha256": "e02c4902434488276ee9ceefee8a548dab65009b91361c407f1559faf81e0f0b",
+    "package_prefix": "",
+    "manifest": "manifests/506523.sha256",
+    "manifest_sha256": "417cf81a28dd0d4ec6362e56e24da832c2053dc5300ae17f88f9da3dd5b35b2b",
+    "source_members": {
+      "OPERA-LICENSE": {
+        "path": "runner/OPERA-LICENSE",
+        "sha256": "bcabcd2b93646bf4afa02d69af3a769b183bfb87462ed7e840d892a85fda9ae6"
+      },
+      "appendix_protocol.py": {
+        "path": "runner/appendix_protocol.py",
+        "sha256": "148803b14480907733225adcfc82843e782181d66b6606337f85599374f92f1c"
+      },
+      "decoders.py": {
+        "path": "versions/506838/decoders.py",
+        "sha256": "3861c454cdc191227b47360d95b139b4aba37a542e6a8de595e6e00dc7042565"
+      },
+      "experiment.py": {
+        "path": "versions/506523/experiment.py",
+        "sha256": "b31634358143732e877a5b0daaf52e507e477759633f6871324e8ddbb6691681"
+      },
+      "job.sh": {
+        "path": "runner/job.sh",
+        "sha256": "5f6b5c9be7c565ae68a6cfba593e9cde6f395388a77c06413a3adab017330a9d"
+      },
+      "opera.py": {
+        "path": "versions/506729/opera.py",
+        "sha256": "d7558afb16e686c654c429c1bda4258751a30fc0e5614d0a7c8544d3162b9000"
+      },
+      "paper_protocol.py": {
+        "path": "versions/506523/paper_protocol.py",
+        "sha256": "87bf4f44e3ca9c908cf4fafc7ff673d5f8df308e94c46c0124e9c710ff5f4f1e"
+      },
+      "run.sh": {
+        "path": "runner/run.sh",
+        "sha256": "2aa2fb311d74cd3bc9408a5c40217be5689b216b8013473722d3984243ba77ae"
+      },
+      "submit.py": {
+        "path": "versions/506523/submit.py",
+        "sha256": "8c4d6efdec9741b1ea65f828773b3b58a1e5476aae2748d0cca16053c2682327"
+      },
+      "upstream.json": {
+        "path": "runner/upstream.json",
+        "sha256": "01566355b9b4fa7dbfeaa48b6c1dddf899d78057260f406a7f1776d0e128bfa3"
+      },
+      "verify_download.py": {
+        "path": "versions/506523/verify_download.py",
+        "sha256": "fef196985b1def8eaa39a751deaa2cb34623348f1f0dae00a27e0adc5fac6bfe"
+      }
+    },
+    "external_members": {
+      "PAPER_RUNBOOK.md": "ea23e9a9673070f8d7527616a09b56f0b358993717efd50dcbd51c55b3e6ae65",
+      "appendix_subset.json": "766c3827d297cf92d46899724f97e5ac25a3b970d66fa985d92ebfb815239026",
+      "paper_roi.zip": "b3a218358c1a48832c4822bc1ef0d4ba6cdb2f3797b8a31485d1efb6475ac869",
+      "paper_subset.json": "65d3b9b6736e5dcafbfa32daaa2626196153a345094c65fd028e2bdedde7fa44"
+    }
+  },
+  "505598": {
+    "package": "slake-decoding-appendix.zip",
+    "package_sha256": "896d286746d64ae87ac6144ee68e75c50c88c27419e6a204172fa8eba0d3c2ea",
+    "package_prefix": "",
+    "manifest": "manifests/505598.sha256",
+    "manifest_sha256": "2339262e7ef90c4cd566b66a8aec6bdea773bdeb64200d71380006e67bf2ff18",
+    "source_members": {
+      "OPERA-LICENSE": {
+        "path": "runner/OPERA-LICENSE",
+        "sha256": "bcabcd2b93646bf4afa02d69af3a769b183bfb87462ed7e840d892a85fda9ae6"
+      },
+      "appendix_protocol.py": {
+        "path": "runner/appendix_protocol.py",
+        "sha256": "148803b14480907733225adcfc82843e782181d66b6606337f85599374f92f1c"
+      },
+      "decoders.py": {
+        "path": "versions/506838/decoders.py",
+        "sha256": "3861c454cdc191227b47360d95b139b4aba37a542e6a8de595e6e00dc7042565"
+      },
+      "experiment.py": {
+        "path": "versions/505598/experiment.py",
+        "sha256": "50ac89e570236b13bb65de7d5eef30dce8c514b34e93a9ec6038a9ecce6eef45"
+      },
+      "job.sh": {
+        "path": "runner/job.sh",
+        "sha256": "5f6b5c9be7c565ae68a6cfba593e9cde6f395388a77c06413a3adab017330a9d"
+      },
+      "opera.py": {
+        "path": "versions/505598/opera.py",
+        "sha256": "293db9ba5d6d8fc69a6c03acc78a6ce944807a2ddafee8beb8491eca5739ef12"
+      },
+      "run.sh": {
+        "path": "runner/run.sh",
+        "sha256": "2aa2fb311d74cd3bc9408a5c40217be5689b216b8013473722d3984243ba77ae"
+      },
+      "submit.py": {
+        "path": "versions/505598/submit.py",
+        "sha256": "00a0c3fe0a0b6f0e0b9221db46631e05a29fb3982126bcefff59ff2e824eee84"
+      },
+      "upstream.json": {
+        "path": "runner/upstream.json",
+        "sha256": "01566355b9b4fa7dbfeaa48b6c1dddf899d78057260f406a7f1776d0e128bfa3"
+      },
+      "verify_download.py": {
+        "path": "versions/505598/verify_download.py",
+        "sha256": "ceeb702c4432618a90a6787e0a13b7919df96df680335f215c1107bd9f12412b"
+      }
+    },
+    "external_members": {
+      "APPENDIX_RUNBOOK.md": "858e8ebf7a321057d4686fffc9e65fcb57d69feb425c4c69807b3389e32bf67d",
+      "appendix_subset.json": "766c3827d297cf92d46899724f97e5ac25a3b970d66fa985d92ebfb815239026"
+    }
+  },
+  "505190": {
+    "package": "slake-decoding-r2-nfsfix.zip",
+    "package_sha256": "57104b4c3e1ce6a64a7c3840d5d4c4e0e073a6c0c2981c233ced3a6a1a3e2d76",
+    "package_prefix": "",
+    "manifest": "manifests/505190.sha256",
+    "manifest_sha256": "b43d5d6a19d5293e88a75f055f1531c0374bb4e7656b3c990625f39b060a6d8b",
+    "source_members": {
+      "OPERA-LICENSE": {
+        "path": "runner/OPERA-LICENSE",
+        "sha256": "bcabcd2b93646bf4afa02d69af3a769b183bfb87462ed7e840d892a85fda9ae6"
+      },
+      "cpu_check.py": {
+        "path": "runner/cpu_check.py",
+        "sha256": "6e82fe40db53a1526a861161a6dd6aea0ca5a6c2aa7bc7fdbfe84f80f0ebcf1b"
+      },
+      "decoders.py": {
+        "path": "versions/505190/decoders.py",
+        "sha256": "37819d8856a14604ec8f541e0cf9c315968327caf9b42a0977cf1af9836e5296"
+      },
+      "experiment.py": {
+        "path": "versions/505190/experiment.py",
+        "sha256": "79e258294808c058923617398f6b987d43c4867df09aa4d736e4efd8c6c22998"
+      },
+      "job.sh": {
+        "path": "runner/job.sh",
+        "sha256": "5f6b5c9be7c565ae68a6cfba593e9cde6f395388a77c06413a3adab017330a9d"
+      },
+      "opera.py": {
+        "path": "versions/505190/opera.py",
+        "sha256": "cd2bc67156d66e5d3807239c2451bbfd574e5274e5ea8b01f51c00058bbaa8cd"
+      },
+      "resume_check.py": {
+        "path": "runner/resume_check.py",
+        "sha256": "58f4f4f7d1f32ef1dbbd3a5143d7aaaf4aa63d9846ae2549513f97d4462ea217"
+      },
+      "run.sh": {
+        "path": "runner/run.sh",
+        "sha256": "2aa2fb311d74cd3bc9408a5c40217be5689b216b8013473722d3984243ba77ae"
+      },
+      "submit.py": {
+        "path": "versions/505190/submit.py",
+        "sha256": "be057cfc3ea60d7f6be94fbc6455e8b1fd83665f215c97b79d55adb2df5c1517"
+      },
+      "upstream.json": {
+        "path": "runner/upstream.json",
+        "sha256": "01566355b9b4fa7dbfeaa48b6c1dddf899d78057260f406a7f1776d0e128bfa3"
+      },
+      "verify_download.py": {
+        "path": "versions/505190/verify_download.py",
+        "sha256": "4f7e5f90d16a072bfc22c0dfc5eb99fdbd38f8b67a8c1591a29c13bd78c021d3"
+      }
+    },
+    "external_members": {
+      "README.md": "7271a65b3e0cc808bebc2278bf67d15c09cd668cdb2c6a526be81d3a252f959b"
+    }
+  },
+  "504946": {
+    "package": "CAST_Spatial_SLAKE_Full.zip",
+    "package_sha256": "08b8ee34a7609155b23238daaeecbe8195507c2d99b29c82b3df523b1edc26f8",
+    "package_prefix": "cast-spatial-slake-full/",
+    "manifest": "manifests/504946.sha256",
+    "manifest_sha256": "78fc888658a49138cdff79feeadf1ff1c6fd5fe635d40772ab39ed201ce007a5",
+    "source_members": {
+      "bundle/source/baseline_runtime.py": {
+        "path": "common-phi/bundle/source/baseline_runtime.py",
+        "sha256": "d3270ae7c4b100a858d4d3d5278dc7ee2fd8e75c491f4db92847a30e14d4f364"
+      },
+      "bundle/source/common.py": {
+        "path": "common-phi/bundle/source/common.py",
+        "sha256": "060f88e32441026fbfead63c81fad84db66b5260b76cec9795927e080dc3bb71"
+      },
+      "bundle/source/guidance.py": {
+        "path": "common-phi/bundle/source/guidance.py",
+        "sha256": "1a8f20c880d2010239ec476053825fb1bb13e05a72d3f27009065b888c4fd155"
+      },
+      "bundle/source/runtime.py": {
+        "path": "common-phi/bundle/source/runtime.py",
+        "sha256": "18ca2efb41b7f86ad4f50488897553e6dcd4a88485d6e5a5a657fd498398ce87"
+      },
+      "bundle/source/v3.py": {
+        "path": "common-phi/bundle/source/v3.py",
+        "sha256": "b3dff3cab702db060cb943e9135c52280632e25e9faa7e13b73978087689874e"
+      },
+      "bundle/vendor/ARegionCD/checkpoints/Phi-3.5-vision-instruct/processing_phi3_v.py": {
+        "path": "common-phi/vendor/processing_phi3_v.py",
+        "sha256": "dabaa9abcfff37bad990f1c0b805da32632f1e774eea181672f83334c8da790a"
+      },
+      "bundle/vendor/ARegionCD/src/highlighter_modules/utils.py": {
+        "path": "common-phi/vendor/utils.py",
+        "sha256": "728a521a04cd191bfbbe4908f47c44bd14e9a6847b73c7517185386d529cb42b"
+      },
+      "control.py": {
+        "path": "common-phi/control.py",
+        "sha256": "7dca5f4111a41460f862c6be9b1ab9cf9ad07a890cc3dfced09fa207974704e2"
+      },
+      "full.py": {
+        "path": "common-phi/full.py",
+        "sha256": "a4c485d001eb1cd2c3d5d4ccc8250dff219f01a72048b6bb877e78e855d1cdca"
+      },
+      "job.sh": {
+        "path": "common-phi/job.sh",
+        "sha256": "d599dbcf316b532eefcf0f079e259a551a1f3b6ebae622cf5b34d53c5a34ee5c"
+      },
+      "run.py": {
+        "path": "common-phi/run.py",
+        "sha256": "cd5a46968742a43093ed8324b1c0ef1f3bc30c0d3fd638cc627a4d11baa76913"
+      },
+      "runtime_env.sh": {
+        "path": "common-phi/runtime_env.sh",
+        "sha256": "102fbf4947b82cd247008e510132303a1178ba7904e408512814d77805b030bc"
+      },
+      "selftest.py": {
+        "path": "common-phi/selftest.py",
+        "sha256": "bc775bd9a33f3822394cf3caf2587f3b8e49fb19e2a47128b885c03443717789"
+      },
+      "spatial.py": {
+        "path": "common-phi/spatial.py",
+        "sha256": "10ff8ded905e9b64c213bac9d6345712a9ba858a04305a4bdcd8b5c044a5761d"
+      }
+    },
+    "external_members": {
+      "README.md": "b01a11833a31472b614ec5dac293f676ee8bebb8f51f3947945262028146ec13",
+      "bundle/cases/slake-en-test-0004/image.jpg": "cbca7fe963c4baab6f0af76f22d594aaa02481338cf332b88adb745c1cca07fd",
+      "bundle/cases/slake-en-test-0015/image.jpg": "cd420f4db5365e1b8b530422231f91eebe3e377c39ad0486c8eedb3f7b8387ee",
+      "bundle/cases/slake-en-test-0025/image.jpg": "150c16f45cf119fbaf46eece5821608cd4b431bcd726ac5c83d0c453536bacdc",
+      "bundle/cases/slake-en-test-0031/image.jpg": "e7217ae9c213221d33d06df9ac90ebec082bab76294a3a1db546e4e56bf52983",
+      "bundle/cases/slake-en-test-0038/image.jpg": "51fe1b1159a25b9b69b84d427beb0ab555333361a14972f757b60e393efe3b2d",
+      "bundle/cases/slake-en-test-0175/image.jpg": "8fb57eb60b1f8e4819e98804a9647be579c74df8cd7fde98052c0ba421f3f15d",
+      "bundle/cases/slake-en-test-0236/image.jpg": "c11cfd5996bbcb1c71adde157eca5a16ea31cf3f0fb13f826fc403b499dd68b9",
+      "bundle/cases/slake-en-test-0287/image.jpg": "2e56953978b6a578e25ef4424929c9a77fb4433a61ab9f90db3af5f903379d20",
+      "bundle/manifest.json": "ae3287194d95b8814468877ab55d08544e64aaa3f64bdc83dd1546ba62d1a20f",
+      "bundle/samples/slake-en-test-0004/Draft_roi.npy": "890194cd9fff6313b802de6e3e5f79159e6d03bbea32e9b23b98dd102dfb3cce",
+      "bundle/samples/slake-en-test-0015/Draft_roi.npy": "a1541e3e2a6c70106677f1f40000a787382d19295361f7393c9ba565ebaeb70c",
+      "bundle/samples/slake-en-test-0025/Draft_roi.npy": "aa23418afd51ca55687aa10c6e23e72b382789490f3743036f80fee2df7f6e99",
+      "bundle/samples/slake-en-test-0031/Draft_roi.npy": "0e180df4be46ad745a66b7079bf6e55381b9c95d563cfda6a58ab1ab6866e222",
+      "bundle/samples/slake-en-test-0038/Draft_roi.npy": "b452f55fdd9b002a3895e54c27d2ea496d5b754fd797dc0969b0fc35b1a961cd",
+      "bundle/samples/slake-en-test-0175/Draft_roi.npy": "890194cd9fff6313b802de6e3e5f79159e6d03bbea32e9b23b98dd102dfb3cce",
+      "bundle/samples/slake-en-test-0236/Draft_roi.npy": "890194cd9fff6313b802de6e3e5f79159e6d03bbea32e9b23b98dd102dfb3cce",
+      "bundle/samples/slake-en-test-0287/Draft_roi.npy": "890194cd9fff6313b802de6e3e5f79159e6d03bbea32e9b23b98dd102dfb3cce"
+    }
+  }
+}

@@ -1,3 +1,11 @@
+## 2026-12-01 · CAST Table 1 재현 실행본 및 검증 게시
+
+- SLAKE 영어 시험 1,061문항의 공통 입력과 점수 규칙을 고정했다. 505190 초기 비교 이후, 505598 부록 설정, 506523·506573의 논문 설정 대조와 전체 확대, 506729 CAST ON, 506838 OPERA·ARCD 후속 수정, 507884 ARCD FA2 검증 순으로 작업했다.
+- 최종 평가 행의 원본은 Job 506729(VCD·DoLA·CAST), Job 506838(OPERA), Job 507884(ARCD FA2)다. 세 개 원본의 출력 5,305·2,122·1,061개를 해당 SLAKE 정답으로 재채점하고, 같은 영상 단위로 paired bootstrap을 다시 계산했다.
+- 507863의 파일럿 8건과 507884의 전체 1,053건을 결합했다. ARCD FA2는 CLOSED 72.60, OPEN 41.64, Overall 53.78이다. 네 전체 워커가 `COMPLETED 0:0`으로 종료했다. FA2와 eager의 차이에는 vision backend 및 ROI 가산 훅 전환이 포함됐다.
+- 검증된 코드와 Slurm 스크립트의 원본 바이트, Job별 멤버 해시, 공개 라이선스와 변경 근거를 보관한다. 원본 영상·라벨·예측·ROI 입력 파일은 기존 승인된 저장 위치에서 관리한다.
+- 실제 실행과 코드 출처는 [재현 실행 안내](../experiments/cast-table-reproduction/README.md), 수치·재사용·Slurm 종료·해시는 [집계 및 검증 기록](../evidence/cast-table-reproduction/summary.json)에 있다.
+
 ## CURRENT — STEP84 독립 검토 완료, 공식 SLAKE 비교 종료 (2026-11-22 KST)
 
 Job 498175의 1,061문항·2,122출력과 4 worker 정상 종료를 검증했다. B2 Temporal ON−OFF는 CLOSED +4.33점 [1.46,7.41], OPEN −1.90점 [−4.32,0.61]이다. B2−B1 대비의 각 95% 구간이 0을 포함한다. STEP82 문자열 감사와 STEP83 실제 RoPE 검증을 포함해 기존 비교의 해석을 갱신했다. 현재 범위의 추가 GPU 실행은 필요 없다. 아래 과거 CURRENT는 해당 시점 기록이다. [최종 비교 및 STEP84 검증](STEP84_FINAL_COMPARISON.md)

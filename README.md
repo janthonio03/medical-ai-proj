@@ -1,3 +1,13 @@
+# CAST Table 1 재현 · 최종 실행본
+
+Phi-3.5V-Med와 SLAKE 영어 시험 1,061문항으로 VCD·DoLA·OPERA·ARCD·CAST를 비교했다. 최종 ARCD FA2는 CLOSED 72.60, OPEN 41.64, Overall 53.78이며 CAST `visual` · Temporal ON은 72.12, 42.48, 54.10이다. Job 506729·506838·507884의 원본으로 전체 비교 점수를 검증했다.
+
+- [최종 점수·실험 설정·Slurm 실행 및 공식 코드 대비 차이](experiments/cast-table-reproduction/README.md)
+- [검증 기록과 원본 해시](evidence/cast-table-reproduction/summary.json)
+- [실험 진행 기록](docs/EXPERIMENT_LOG.md)
+
+아래 내용은 이 브랜치의 기반이 된 이전 CAST 공개 코드 검증 이력이다.
+
 ## CURRENT — STEP84 독립 검토 완료, 공식 SLAKE 비교 종료 (2026-11-22 KST)
 
 Job 498175의 1,061문항·2,122출력과 4 worker 정상 종료를 검증했다. B2 Temporal ON−OFF는 CLOSED +4.33점 [1.46,7.41], OPEN −1.90점 [−4.32,0.61]이다. B2−B1 대비의 각 95% 구간이 0을 포함한다. STEP82 문자열 감사와 STEP83 실제 RoPE 검증을 포함해 기존 비교의 해석을 갱신했다. 현재 범위의 추가 GPU 실행은 필요 없다. 아래 과거 CURRENT는 해당 시점 기록이다. [최종 비교 및 STEP84 검증](docs/STEP84_FINAL_COMPARISON.md)

@@ -1,0 +1,14 @@
+{
+  "eager": {
+    "job": "506838",
+    "report_sha256": "3ab47a0c16c293b75a8b1c28e3926108ee11bccaa39d2387a9c7aa7371a2771b",
+    "paired-scores.json": "6c9f4663d4f3a8e9b061044b989b5ba5a89d1fac4fee046e273fa70be1d547d8",
+    "outputs.json": "50942e669d43d96e0bdcabe0bef18060201cfb84f5b1dc42d11a27b2b9ca9e32"
+  },
+  "cast_on": {
+    "job": "506729",
+    "report_sha256": "900acf1975a32feb5fb557cdfcfa0484814ad94a79bbd0282a31cd7ce17771f5",
+    "paired-scores.json": "3b51633ca6fed5ddb5bc4afd5c407b4d763cd7814c176800c6fb0c5c073a9311",
+    "outputs.json": "e7dcdd3646e464261ceacfb251657a15169eae3f42bbe949e37851e1dbe970e5"
+  }
+}

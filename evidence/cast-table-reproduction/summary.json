@@ -1,0 +1,1161 @@
+{
+  "summary_date_kst": "2026-12-01",
+  "scope": "Phi-3.5V-Med × SLAKE English test",
+  "paper_url": "https://arxiv.org/html/2608.17427v1#S3",
+  "base_commit": "ccaca531c5128ecf12bdd40b21b84f7965a2c857",
+  "dataset": {
+    "questions": 1061,
+    "closed": 416,
+    "open": 645,
+    "images": 96,
+    "original_test_json_sha256": "6be8f7b4c5a46cdbc713a5210a25b6ed5aa1fd1574c83cefb4f998131f17c2c3",
+    "evaluation": "CLOSED case-insensitive substring; OPEN reference-token-set recall"
+  },
+  "bootstrap": {
+    "seed": 20261127,
+    "replicates": 10000,
+    "unit": "image",
+    "interval": "percentile"
+  },
+  "checkpoints": {
+    "microsoft__Phi-3.5-vision-instruct/config.json": {
+      "sha256": "567e28c638a3e41aba1a304ae58b283845ad07e1c60e970643b0ad8fc229b382",
+      "size": 3778
+    },
+    "microsoft__Phi-3.5-vision-instruct/configuration_phi3_v.py": {
+      "sha256": "18ff44c5c1f9a6523184fb2e580e03ebf722a65f37b9cc57cd1a6d620a0f2666",
+      "size": 10712
+    },
+    "microsoft__Phi-3.5-vision-instruct/generation_config.json": {
+      "sha256": "bf86d2cd9250f89f09563b7f80e25e34663f673b836f531dc207362165051dc9",
+      "size": 136
+    },
+    "microsoft__Phi-3.5-vision-instruct/model-00001-of-00002.safetensors": {
+      "sha256": "be7bdee601478b3560aeb7122fe87a7d68445bb21b5f1ca88a764e8530b3aab8",
+      "size": 4944122112
+    },
+    "microsoft__Phi-3.5-vision-instruct/model-00002-of-00002.safetensors": {
+      "sha256": "94621eca6936d7a2fb94bd90f37edb0e28850235e7ba2c5e20445d2fc56bcaed",
+      "size": 3349208776
+    },
+    "microsoft__Phi-3.5-vision-instruct/model.safetensors.index.json": {
+      "sha256": "72d628080d85b3a0e96eac71a47f7a04a666aabf8a91269100c99a8d543f345c",
+      "size": 68901
+    },
+    "microsoft__Phi-3.5-vision-instruct/modeling_phi3_v.py": {
+      "sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+      "size": 88866
+    },
+    "microsoft__Phi-3.5-vision-instruct/preprocessor_config.json": {
+      "sha256": "0f3d920fcec587bb425312d30b0660e1fabaf46a75961f2b75ddbb1ff92de01c",
+      "size": 442
+    },
+    "microsoft__Phi-3.5-vision-instruct/processing_phi3_v.py": {
+      "sha256": "990ef3d1f6b5cc61b44cf8ec8e8886b19721b7e01e8bae3ebea32781b0fcf598",
+      "size": 22045
+    },
+    "microsoft__Phi-3.5-vision-instruct/processor_config.json": {
+      "sha256": "286a9e7fb58a489eae6825b79be69f62068c2028435c29ee52c3a485d071707b",
+      "size": 119
+    },
+    "microsoft__Phi-3.5-vision-instruct/special_tokens_map.json": {
+      "sha256": "f9535fada19315e0d8eb89521cebe111c008fee98d16e7c6744acfb50505d8c3",
+      "size": 670
+    },
+    "microsoft__Phi-3.5-vision-instruct/tokenizer.json": {
+      "sha256": "493f8ad437be806d5ccdc57e91479bdbb0c656448c1b89ff70f7653530d78518",
+      "size": 1851360
+    },
+    "microsoft__Phi-3.5-vision-instruct/tokenizer_config.json": {
+      "sha256": "581d4654c018fbcef2504b57a805dcad37126038137b5d25d22b5a02abc1ef29",
+      "size": 9519
+    },
+    "ecoxial2007__Phi-3.5V-Med/adapter_config.json": {
+      "sha256": "2d0acc23c7b65b96e2f466583f7559b5d3721e5c71e31ebece92ddb7a4fdc94d",
+      "size": 541
+    },
+    "ecoxial2007__Phi-3.5V-Med/adapter_model.safetensors": {
+      "sha256": "53fc9f29b07dd4be04470fcc733fadf1af64a7604627a632fc8870bf20bc22be",
+      "size": 411683096
+    }
+  },
+  "final_results": {
+    "VCD": {
+      "method": "VCD",
+      "verified_job": "506729",
+      "reproduction": {
+        "closed": 66.34615384615384,
+        "open": 39.95622336320011,
+        "overall": 50.30326490976821
+      },
+      "versus_cast_on_pp": {
+        "closed": {
+          "difference": -5.769230769230769,
+          "ci95": [
+            -10.023866348448687,
+            -1.3624401913875772
+          ]
+        },
+        "open": {
+          "difference": -2.5278700627537836,
+          "ci95": [
+            -5.586049166563565,
+            0.4327537357935529
+          ]
+        }
+      },
+      "paper": {
+        "closed": 61.42,
+        "open": 40.16,
+        "overall": 50.79
+      },
+      "settings": {
+        "backend": "flash_attention_2",
+        "dtype": "bfloat16",
+        "alpha": 0.35,
+        "beta": 0.03,
+        "noise_step": 250,
+        "sample": true,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "top_k": null,
+        "seed": 42
+      },
+      "source_origins": {
+        "506573": 814,
+        "505598": 239,
+        "506561": 8
+      },
+      "difference_from_paper_pp": {
+        "closed": 4.926153846153838,
+        "open": -0.203776636799887,
+        "overall": -0.4867350902317895
+      }
+    },
+    "DoLA": {
+      "method": "DoLA",
+      "verified_job": "506729",
+      "reproduction": {
+        "closed": 68.02884615384616,
+        "open": 43.253817242189335,
+        "overall": 52.96768343186816
+      },
+      "versus_cast_on_pp": {
+        "closed": {
+          "difference": -4.086538461538462,
+          "ci95": [
+            -7.6738609112709835,
+            -0.24813895781637718
+          ]
+        },
+        "open": {
+          "difference": 0.7697238162354442,
+          "ci95": [
+            -2.4191387471854915,
+            3.7535007016246285
+          ]
+        }
+      },
+      "paper": {
+        "closed": 59.84,
+        "open": 47.24,
+        "overall": 53.54
+      },
+      "settings": {
+        "backend": "flash_attention_2",
+        "dtype": "bfloat16",
+        "layers": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "mature": 32,
+        "relative_top": 0.1,
+        "repetition_penalty": 1.2,
+        "sample": false
+      },
+      "source_origins": {
+        "506573": 814,
+        "505598": 239,
+        "506561": 8
+      },
+      "difference_from_paper_pp": {
+        "closed": 8.188846153846157,
+        "open": -3.986182757810667,
+        "overall": -0.5723165681318392
+      }
+    },
+    "OPERA": {
+      "method": "OPERA",
+      "verified_job": "506838",
+      "reproduction": {
+        "closed": 65.86538461538461,
+        "open": 41.65765629719118,
+        "overall": 51.14909360196825
+      },
+      "versus_cast_on_pp": {
+        "closed": {
+          "difference": -6.25,
+          "ci95": [
+            -9.762355920363255,
+            -2.6893225594847663
+          ]
+        },
+        "open": {
+          "difference": -0.8264371287627106,
+          "ci95": [
+            -3.3568052418595897,
+            1.701906207524964
+          ]
+        }
+      },
+      "paper": {
+        "closed": 65.35,
+        "open": 36.22,
+        "overall": 50.79
+      },
+      "settings": {
+        "backend": "eager",
+        "dtype": "bfloat16",
+        "beams": 3,
+        "candidates": 4,
+        "scale": 40.0,
+        "threshold": 15,
+        "penalty": 0.85,
+        "window": 512,
+        "sample": false,
+        "length_penalty": 1.0,
+        "beam_length": "prompt_and_answer_without_eos",
+        "rejection_history": "official"
+      },
+      "source_origins": {
+        "506573": 797,
+        "506523": 237,
+        "506838": 15,
+        "506561": 8,
+        "506834": 4
+      },
+      "difference_from_paper_pp": {
+        "closed": 0.5153846153846189,
+        "open": 5.437656297191182,
+        "overall": 0.35909360196824736
+      }
+    },
+    "ARCD": {
+      "method": "ARCD",
+      "verified_job": "507884",
+      "reproduction": {
+        "closed": 72.59615384615384,
+        "open": 41.637219369777505,
+        "overall": 53.77568943780066
+      },
+      "versus_cast_on_pp": {
+        "closed": {
+          "difference": 0.4807692307692308,
+          "ci95": [
+            -3.5714285714285716,
+            4.491792174675272
+          ]
+        },
+        "open": {
+          "difference": -0.846874056176382,
+          "ci95": [
+            -3.8102946750777282,
+            2.117438937526796
+          ]
+        }
+      },
+      "paper": {
+        "closed": 65.87,
+        "open": 44.54,
+        "overall": 52.9
+      },
+      "settings": {
+        "backend": "flash_attention_2",
+        "dtype": "bfloat16",
+        "alpha": 0.01,
+        "beta": 3.0,
+        "cfg": 1.5,
+        "sample": false,
+        "roi": "ARCD public visual annotations",
+        "disjoint_mask": "public_box",
+        "attention_bias": "disabled_by_public_fa2_hook_dispatch"
+      },
+      "source_origins": {
+        "507884": 1053,
+        "507863": 8
+      },
+      "difference_from_paper_pp": {
+        "closed": 6.726153846153835,
+        "open": -2.9027806302224946,
+        "overall": 0.8756894378006592
+      }
+    },
+    "CAST": {
+      "method": "CAST",
+      "verified_job": "506729",
+      "reproduction": {
+        "closed": 72.11538461538461,
+        "open": 42.48409342595389,
+        "overall": 54.10201720993426
+      },
+      "versus_cast_on_pp": {},
+      "paper": {
+        "closed": 81.49,
+        "open": 44.9,
+        "overall": 59.25
+      },
+      "settings": {
+        "backend": "flash_attention_2",
+        "dtype": "bfloat16",
+        "visual": true,
+        "temporal": true,
+        "cfg": 1.5,
+        "sample": false,
+        "roi": "frozen Draft",
+        "temporal_weights": [
+          1.0,
+          0.5
+        ]
+      },
+      "source_origins": {
+        "506729": 1053,
+        "506712": 8
+      },
+      "difference_from_paper_pp": {
+        "closed": -9.374615384615382,
+        "open": -2.4159065740461116,
+        "overall": -5.14798279006574
+      }
+    }
+  },
+  "arcd_fa2_minus_eager": {
+    "closed": {
+      "new": 72.59615384615384,
+      "control": 73.3173076923077,
+      "delta_pp": -0.7211538461538461,
+      "ci95_pp": [
+        -3.0613448209472467,
+        1.6706443914081146
+      ],
+      "gains": 11,
+      "losses": 14,
+      "ties": 391
+    },
+    "open": {
+      "new": 41.637219369777505,
+      "control": 42.38398939561731,
+      "delta_pp": -0.7467700258397935,
+      "ci95_pp": [
+        -2.6523375000000002,
+        1.1590066777963268
+      ],
+      "gains": 29,
+      "losses": 34,
+      "ties": 582
+    }
+  },
+  "arcd_fa2_evidence": {
+    "fa2_calls": 2208128,
+    "attention_calls": 0,
+    "embedding_calls": 1061,
+    "contrast_steps": 68603,
+    "changed_tokens": 880,
+    "changed_predictions": 880
+  },
+  "cast_on_minus_off": {
+    "closed": {
+      "new": 72.11538461538461,
+      "control": 67.78846153846155,
+      "delta_pp": 4.326923076923077,
+      "ci95_pp": [
+        1.246805250555204,
+        7.434052757793765
+      ],
+      "gains": 28,
+      "losses": 10,
+      "ties": 378
+    },
+    "open": {
+      "new": 42.48409342595389,
+      "control": 43.99578844927682,
+      "delta_pp": -1.5116950233229298,
+      "ci95_pp": [
+        -4.370961065553286,
+        1.318445072815235
+      ],
+      "gains": 66,
+      "losses": 80,
+      "ties": 499
+    }
+  },
+  "archives": {
+    "505190": {
+      "protocol": "initial_comparison",
+      "archive_sha256": "0c8f1f36e022f44864ef47d5c0eb415d005ca98bba3c82191e4a9024576c694f",
+      "member_sha256": {
+        "report.json": "faaf555fb480da5d96a627e683a6ef9ff6b4bd62b764a7b5b5e3ceacfba97d00",
+        "outputs.json": "d6ea36f6505f2cf377b3a416237c84de29486762508e5740ff86b2c95e0a323d",
+        "paired-scores.json": "c14601482e615616515655a18f2e8b3859c1e6cd164268de90e798ae5eb1bdcf"
+      },
+      "plan_sha256": "13b04ff26c782ac360ddfa78cb056dfb1412462bafd1e0e0e199685dbc4b1daa",
+      "fixture_sha256": "a501ea0ea4043bcc325c752988d1b02c0d4f891c023a47e36b41a5c010c32f9d",
+      "spatial_plan_sha256": "7a816ce8fb46b028e23dc742edbaa21e3f6ac5c2aabd5926fa0f190fd983c2a6",
+      "counts": {
+        "complete": 5305,
+        "per_method": {
+          "VCD": 1061,
+          "DoLA": 1061,
+          "OPERA": 1061,
+          "ARCD": 1061,
+          "CAST": 1061
+        },
+        "duplicate": 0,
+        "failed": 0,
+        "missing_count": 0
+      },
+      "sequence_origins": {
+        "VCD": {
+          "505190": 1053,
+          "505167": 8
+        },
+        "DoLA": {
+          "505190": 1053,
+          "505167": 8
+        },
+        "OPERA": {
+          "505190": 1053,
+          "505188": 8
+        },
+        "ARCD": {
+          "505190": 1053,
+          "505188": 8
+        },
+        "CAST": {
+          "504946": 1053,
+          "504940": 8
+        }
+      },
+      "run_environments": {
+        "VCD": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ],
+        "DoLA": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ],
+        "OPERA": [
+          {
+            "attention_class": "Phi3Attention",
+            "backend": "eager",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPSdpaAttention"
+            ]
+          }
+        ],
+        "ARCD": [
+          {
+            "attention_class": "Phi3Attention",
+            "backend": "eager",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPSdpaAttention"
+            ]
+          }
+        ],
+        "CAST": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ]
+      },
+      "slurm_accounting": {
+        "505167": {
+          "phase": "pilot",
+          "workers": [
+            {
+              "task": "505167_0",
+              "state": "FAILED",
+              "exit_code": "1:0",
+              "elapsed": "00:01:22"
+            }
+          ]
+        },
+        "505188": {
+          "phase": "pilot",
+          "workers": [
+            {
+              "task": "505188_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:05:33"
+            }
+          ]
+        },
+        "505190": {
+          "phase": "full",
+          "workers": [
+            {
+              "task": "505190_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "03:32:33"
+            },
+            {
+              "task": "505190_1",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "03:36:16"
+            },
+            {
+              "task": "505190_2",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "03:35:02"
+            },
+            {
+              "task": "505190_3",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "03:36:58"
+            }
+          ]
+        }
+      },
+      "official_answer_rescore_outputs": null
+    },
+    "505598": {
+      "protocol": "appendix",
+      "archive_sha256": "c73a18e784dd47aa53ddd3250aea19bf776e02d2e549ed88ae75331c5e29e422",
+      "member_sha256": {
+        "report.json": "d38bbf51b9fd9c1ae58d28982bf482f96584810d649af1b6aeed00d3f5f6c59d",
+        "outputs.json": "7eb12b47b34c204953eb8a91541feb708f83119582fb0d83c17c51ad9e97b5b8",
+        "paired-scores.json": "0eb17b6d0ba01b9c9a40303e8737f0137b88675e2803c70d9d7b13938b0207b6"
+      },
+      "plan_sha256": "29da9bc6a8818941d8761e22744de4640e3ba9d3015e0f6eb21e116f3d84782e",
+      "fixture_sha256": "a501ea0ea4043bcc325c752988d1b02c0d4f891c023a47e36b41a5c010c32f9d",
+      "spatial_plan_sha256": "7a816ce8fb46b028e23dc742edbaa21e3f6ac5c2aabd5926fa0f190fd983c2a6",
+      "counts": {
+        "complete": 717,
+        "per_method": {
+          "VCD": 239,
+          "DoLA": 239,
+          "OPERA": 239
+        },
+        "duplicate": 0,
+        "failed": 0,
+        "missing_count": 0
+      },
+      "sequence_origins": {
+        "VCD": {
+          "505598": 231,
+          "505563": 8
+        },
+        "DoLA": {
+          "505598": 231,
+          "505563": 8
+        },
+        "OPERA": {
+          "505598": 231,
+          "505563": 8
+        }
+      },
+      "run_environments": {
+        "VCD": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ],
+        "DoLA": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ],
+        "OPERA": [
+          {
+            "attention_class": "Phi3Attention",
+            "backend": "eager",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPSdpaAttention"
+            ]
+          }
+        ]
+      },
+      "slurm_accounting": {
+        "505563": {
+          "phase": "pilot",
+          "workers": [
+            {
+              "task": "505563_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:06:55"
+            }
+          ]
+        },
+        "505598": {
+          "phase": "full",
+          "workers": [
+            {
+              "task": "505598_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:30:22"
+            },
+            {
+              "task": "505598_1",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:27:44"
+            },
+            {
+              "task": "505598_2",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:29:12"
+            },
+            {
+              "task": "505598_3",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:27:04"
+            }
+          ]
+        }
+      },
+      "official_answer_rescore_outputs": null
+    },
+    "506729": {
+      "protocol": "cast_temporal",
+      "archive_sha256": "a6e62f759681f77a6426bc64445c031a9e6120e2545aed49a12e7cc5f57e5181",
+      "member_sha256": {
+        "report.json": "900acf1975a32feb5fb557cdfcfa0484814ad94a79bbd0282a31cd7ce17771f5",
+        "outputs.json": "e7dcdd3646e464261ceacfb251657a15169eae3f42bbe949e37851e1dbe970e5",
+        "paired-scores.json": "3b51633ca6fed5ddb5bc4afd5c407b4d763cd7814c176800c6fb0c5c073a9311"
+      },
+      "plan_sha256": "d072ff72edd0a310bd3a85c8b35b72ac724a08b4a79b5874bc185d6a9037f669",
+      "fixture_sha256": "a501ea0ea4043bcc325c752988d1b02c0d4f891c023a47e36b41a5c010c32f9d",
+      "spatial_plan_sha256": "7a816ce8fb46b028e23dc742edbaa21e3f6ac5c2aabd5926fa0f190fd983c2a6",
+      "counts": {
+        "complete": 5305,
+        "per_method": {
+          "VCD": 1061,
+          "DoLA": 1061,
+          "OPERA": 1061,
+          "ARCD": 1061,
+          "CAST": 1061
+        },
+        "duplicate": 0,
+        "failed": 0,
+        "missing_count": 0
+      },
+      "sequence_origins": {
+        "VCD": {
+          "506573": 814,
+          "505598": 239,
+          "506561": 8
+        },
+        "DoLA": {
+          "506573": 814,
+          "505598": 239,
+          "506561": 8
+        },
+        "OPERA": {
+          "506573": 814,
+          "506523": 239,
+          "506561": 8
+        },
+        "ARCD": {
+          "506573": 814,
+          "506523": 239,
+          "506561": 8
+        },
+        "CAST": {
+          "506729": 1053,
+          "506712": 8
+        }
+      },
+      "run_environments": {
+        "VCD": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ],
+        "DoLA": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ],
+        "OPERA": [
+          {
+            "attention_class": "Phi3Attention",
+            "backend": "eager",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPSdpaAttention"
+            ]
+          }
+        ],
+        "ARCD": [
+          {
+            "attention_class": "Phi3Attention",
+            "backend": "eager",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPSdpaAttention"
+            ]
+          }
+        ],
+        "CAST": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ]
+      },
+      "slurm_accounting": {
+        "506712": {
+          "phase": "pilot",
+          "workers": [
+            {
+              "task": "506712_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:01:27"
+            }
+          ]
+        },
+        "506729": {
+          "phase": "full",
+          "workers": [
+            {
+              "task": "506729_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:36:20"
+            },
+            {
+              "task": "506729_1",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:34:51"
+            },
+            {
+              "task": "506729_2",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:39:42"
+            },
+            {
+              "task": "506729_3",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:35:24"
+            }
+          ]
+        }
+      },
+      "official_answer_rescore_outputs": 5305
+    },
+    "506838": {
+      "protocol": "followup",
+      "archive_sha256": "b899babf289f603abcfcbe32f6834fdb64c276a5100dda900b6bc3ddfbd0fe04",
+      "member_sha256": {
+        "report.json": "3ab47a0c16c293b75a8b1c28e3926108ee11bccaa39d2387a9c7aa7371a2771b",
+        "outputs.json": "50942e669d43d96e0bdcabe0bef18060201cfb84f5b1dc42d11a27b2b9ca9e32",
+        "paired-scores.json": "6c9f4663d4f3a8e9b061044b989b5ba5a89d1fac4fee046e273fa70be1d547d8"
+      },
+      "plan_sha256": "fda648dc2da51ed6229f17b93094d0841966b52a77343c95546f2c4c5dc3f5f6",
+      "fixture_sha256": "a501ea0ea4043bcc325c752988d1b02c0d4f891c023a47e36b41a5c010c32f9d",
+      "spatial_plan_sha256": "7a816ce8fb46b028e23dc742edbaa21e3f6ac5c2aabd5926fa0f190fd983c2a6",
+      "counts": {
+        "complete": 2122,
+        "per_method": {
+          "OPERA": 1061,
+          "ARCD": 1061
+        },
+        "duplicate": 0,
+        "failed": 0,
+        "missing_count": 0
+      },
+      "sequence_origins": {
+        "OPERA": {
+          "506573": 797,
+          "506523": 237,
+          "506838": 15,
+          "506561": 8,
+          "506834": 4
+        },
+        "ARCD": {
+          "506573": 805,
+          "506523": 237,
+          "506834": 4,
+          "506838": 7,
+          "506561": 8
+        }
+      },
+      "run_environments": {
+        "OPERA": [
+          {
+            "attention_class": "Phi3Attention",
+            "backend": "eager",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPSdpaAttention"
+            ]
+          }
+        ],
+        "ARCD": [
+          {
+            "attention_class": "Phi3Attention",
+            "backend": "eager",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPSdpaAttention"
+            ]
+          }
+        ]
+      },
+      "slurm_accounting": {
+        "506834": {
+          "phase": "pilot",
+          "workers": [
+            {
+              "task": "506834_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:09:02"
+            }
+          ]
+        },
+        "506838": {
+          "phase": "full",
+          "workers": [
+            {
+              "task": "506838_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:06:43"
+            },
+            {
+              "task": "506838_1",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:05:44"
+            }
+          ]
+        }
+      },
+      "official_answer_rescore_outputs": 2122
+    },
+    "507884": {
+      "protocol": "arcd_fa2",
+      "archive_sha256": "126603bee1be5179c368b2a19bf9f6d5d2c3fc949f7188e2fe8901c823af120e",
+      "member_sha256": {
+        "report.json": "73c5bae1538cd421bb70aed50e3e1c339be7e835708fcfee5c2cb52ba1fd411d",
+        "outputs.json": "9a77b2965714181b55160387ccf19b95807cfcc0ba6d2b47f5ebb9fa565c7f16",
+        "paired-scores.json": "e29d5bcfc3ac2899b9abb5e3c9559202b153a6c46052455fbd96d45f0efbb4a2"
+      },
+      "plan_sha256": "12c4134b179f5a628aa7bbf46f194e61acf88735d66ce769bd478ca865be0453",
+      "fixture_sha256": "a501ea0ea4043bcc325c752988d1b02c0d4f891c023a47e36b41a5c010c32f9d",
+      "spatial_plan_sha256": "7a816ce8fb46b028e23dc742edbaa21e3f6ac5c2aabd5926fa0f190fd983c2a6",
+      "counts": {
+        "complete": 1061,
+        "per_method": {
+          "ARCD": 1061
+        },
+        "duplicate": 0,
+        "failed": 0,
+        "missing_count": 0
+      },
+      "sequence_origins": {
+        "ARCD": {
+          "507884": 1053,
+          "507863": 8
+        }
+      },
+      "run_environments": {
+        "ARCD": [
+          {
+            "attention_class": "Phi3FlashAttention2",
+            "backend": "flash_attention_2",
+            "cuda": "12.1",
+            "dtype": "torch.bfloat16",
+            "flash-attn": "2.5.8",
+            "gpu": "NVIDIA RTX A5000",
+            "gpu_capability": [
+              8,
+              6
+            ],
+            "model_source_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c",
+            "peft": "0.11.1",
+            "torch": "2.3.0+cu121",
+            "transformers": "4.43.0",
+            "vision_attention_classes": [
+              "CLIPAttentionFA2"
+            ]
+          }
+        ]
+      },
+      "slurm_accounting": {
+        "507863": {
+          "phase": "pilot",
+          "workers": [
+            {
+              "task": "507863_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:00:55"
+            }
+          ]
+        },
+        "507884": {
+          "phase": "full",
+          "workers": [
+            {
+              "task": "507884_0",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:18:03"
+            },
+            {
+              "task": "507884_1",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:21:00"
+            },
+            {
+              "task": "507884_2",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:17:55"
+            },
+            {
+              "task": "507884_3",
+              "state": "COMPLETED",
+              "exit_code": "0:0",
+              "elapsed": "00:17:42"
+            }
+          ]
+        }
+      },
+      "official_answer_rescore_outputs": 1061
+    }
+  },
+  "baseline_506573_artifact_hashes": {
+    "job": "506573",
+    "report_sha256": "d34f93ad4ac8e1aaef98045c281292de4cdf233a72970eaa128ff5bdb6b4e6b5",
+    "paired-scores.json": "914e819bd458696f59bc9c09a4988444f583d5f6dc31798adde5024ec58cf1d7",
+    "outputs.json": "99d646f25390b29e3dda54ab60eb78ae0ccd8772832981c2f836f651225e97fb"
+  }
+}

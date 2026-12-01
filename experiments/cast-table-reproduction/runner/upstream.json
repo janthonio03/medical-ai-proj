@@ -1,0 +1,118 @@
+{
+  "paper": "https://arxiv.org/html/2608.17427v1#S3",
+  "cast_miccai": "https://papers.miccai.org/miccai-2026/0209-Paper4832.html",
+  "paper_baseline_hyperparameters": "not specified in public CAST paper and pinned CAST repository",
+  "official_sources": {
+    "csyifan/CAST": {
+      "commit": "9f709e4dce7aa1812a1dc292ed527766b609199f",
+      "files_sha256": {
+        "evaluate_slake.py": "e373b6ce64c38bb2b9835c1f37cd5a4cecdabcfef786e43aa3382199f50e4a00",
+        "README.md": "d7ae53fea667eab944a2cb5e473780866c60dc0b25b6acb39e3a9f24e459ab31"
+      }
+    },
+    "ecoxial2007/ARegionCD": {
+      "commit": "ddd220db3950fa6283c2a0ee4e4d0ae52d618138",
+      "files_sha256": {
+        "evaluate_ARegion.py": "ac32ae45ba047fc652b60e4041be0aeb47a415b3906766c17c9bdae8d4d1ae0e",
+        "evaluate_baseline.py": "307eab306cc918bb43479452b28e1d027f1392b9c8fe512cba108325120a6c47",
+        "src/highlighter_modules/guidance.py": "edac796c4840be024a435312ef9539f35683ac98f19dd805e2de655b14ecdd92",
+        "src/datasets/region_vqa.py": "2ed0b6c9837786d22b1ae04fe7a7846fb18c4dd082e25ed9729b7e4a95f288f8",
+        "README.md": "33f5a1d9adcd283cc51892767f900be238be6d5183ff92892ceb2da28917c52b"
+      }
+    },
+    "voidism/DoLa": {
+      "commit": "805230e57e63ca561cb759994681b122ff6f81f0",
+      "files_sha256": {
+        "dola.py": "5b322801113deb49bb7630f1bb7ee962082f94251c7e0e8da5c3bf2d4a87e3d1",
+        "tfqa_eval.py": "8799ff1054be5ec94538cb11bbb1fb264cf7d3950f90c961385318551e6b55aa",
+        "README.md": "4f8eba9f790a6d5d6e340bc0e66979f77c097138d9e18a852aed456afdeeb47e",
+        "transformers-4.28.1/src/transformers/generation/utils.py": "b30ad233ed86576e6e79a438e8f649c2aa4151c73a6a401e4cc9f7a27ad99f3d",
+        "transformers-4.28.1/src/transformers/models/llama/modeling_llama.py": "d322cf55beba7a2ce215f33c71b1513fd0d3b8ab00e44348033a11d0ea66da92"
+      }
+    },
+    "shikiw/OPERA": {
+      "commit": "e1bb7632508bdfaa5cdaf5b69b64419688107da8",
+      "files_sha256": {
+        "pope_eval.py": "f79de38e8cdc8217c5c7bb02b9605247199b409a200db60399191c440fd52b51",
+        "minigpt4/models/llava.py": "984fad047eb47c2c85939fb1d3c7b6a1c0bb45c103c38bb78d2e0f09326a84ce",
+        "LICENSE": "bcabcd2b93646bf4afa02d69af3a769b183bfb87462ed7e840d892a85fda9ae6",
+        "transformers-4.29.2/src/transformers/generation/utils.py": "86b638efa35cd9a4919f302873dc2cac5791dc8adb374263c8eedb870d3f5c51"
+      }
+    },
+    "DAMO-NLP-SG/VCD": {
+      "commit": "d6568ff81b8fd306a49e630df44f2db5c2300191",
+      "files_sha256": {
+        "vcd_utils/vcd_sample.py": "bc73c6b4084a777b7407c53ae0356d0657c3d3077663f4037f13a65c9f5e51e8",
+        "vcd_utils/vcd_add_noise.py": "8567bf7f7878e5ff533ef28f192a314e6c9d3579d2987505de4f6c1dcb7a32f7",
+        "experiments/eval/object_hallucination_vqa_llava.py": "921a257d2f24cf6f4fead393be2e3d8da417909afbfc54dba43a525c60b698c4"
+      }
+    }
+  },
+  "settings": {
+    "VCD": {
+      "backend": "flash_attention_2",
+      "dtype": "bfloat16",
+      "alpha": 1.0,
+      "beta": 0.1,
+      "noise_step": 500,
+      "sample": true,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": null,
+      "seed": 42
+    },
+    "DoLA": {
+      "backend": "flash_attention_2",
+      "dtype": "bfloat16",
+      "layers": [
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30
+      ],
+      "mature": 32,
+      "relative_top": 0.1,
+      "repetition_penalty": 1.2,
+      "sample": false
+    },
+    "OPERA": {
+      "backend": "eager",
+      "dtype": "bfloat16",
+      "beams": 5,
+      "candidates": 5,
+      "scale": 50.0,
+      "threshold": 15,
+      "penalty": 1.0,
+      "window": 512,
+      "sample": false,
+      "length_penalty": 1.0
+    },
+    "ARCD": {
+      "backend": "eager",
+      "dtype": "bfloat16",
+      "alpha": 0.01,
+      "beta": 3.0,
+      "cfg": 1.5,
+      "sample": false,
+      "roi": "frozen Draft"
+    },
+    "CAST": {
+      "backend": "flash_attention_2",
+      "dtype": "bfloat16",
+      "visual": true,
+      "temporal": false,
+      "cfg": 1.5,
+      "sample": false,
+      "roi": "frozen Draft"
+    }
+  },
+  "transformers": {
+    "release": "4.43.0",
+    "generation_utils_sha256": "2af41fe14a4bd229c5e575021fc83b09c8724bc32b8f1f924ca94bbce8219484"
+  },
+  "phi_modeling_sha256": "b223be7d7e9f01903dd8704e5da45c6030824134441aa2734c40c36597c3b41c"
+}
