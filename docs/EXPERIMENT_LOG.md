@@ -1,3 +1,14 @@
+## 2026-12-02 · 공식 ARCD CLI 재실행 (B Full, D 공개 표본)
+
+- 공식 ARCD 커밋 `ddd220db3950fa6283c2a0ee4e4d0ae52d618138`을 수정 없이 실행했다. smoke `509687`은 외부 관찰기 검사 오류로 실패했고 `509692`에서 통과했다. 전체는 QoS 제출 수 한도 때문에 Wave Job 18개(`509725`–`509812`)로 나눠 실행했다.
+- 69개 배열 작업 모두 `COMPLETED 0:0`, 누락 0, accounting 미확인 0이다. 결과 압축 SHA-256은 `901affe1…040c4d3e`이고 Mac에서 원 출력으로 점수를 다시 계산해 서버 `verified.json`과 일치시켰다.
+- Full CAST 채점 72.12 / 42.08 / 53.85, 공개 표본 254 CAST 채점 71.43 / 49.15 / 59.59다. 기존 FA2 재구현과 조건이 같은 928문항의 예측은 모두 같았다. [실행 기록](../experiments/cast-table-official-arcd/README.md) · [집계](../evidence/cast-table-official-arcd/summary.json)
+- 남은 작업은 C(기존 ARCD 표본 43건 추가)와 VCD·DoLA·OPERA 표본 추가분이다. 이 실행이 끝나야 공개 표본 254건의 방법별 비교를 완성한다.
+
+## 2026-12-02 · 공개 SLAKE 표본 CPU 민감도 검증
+
+- [CPU 근거](../evidence/cast-table-reproduction/sensitivity-cpu.json)는 원본 분할과 보관 예측 5,305개의 재채점 결과를 기록한다. 공식 ARCD GPU 검증은 대기 상태다.
+
 ## 2026-12-01 · CAST Table 1 재현 실행본 및 검증 게시
 
 - SLAKE 영어 시험 1,061문항의 공통 입력과 점수 규칙을 고정했다. 505190 초기 비교 이후, 505598 부록 설정, 506523·506573의 논문 설정 대조와 전체 확대, 506729 CAST ON, 506838 OPERA·ARCD 후속 수정, 507884 ARCD FA2 검증 순으로 작업했다.

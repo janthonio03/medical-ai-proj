@@ -1,10 +1,13 @@
 # CAST Table 1 재현 · 최종 실행본
 
+[공개 SLAKE 표본의 CPU 민감도 검증](evidence/cast-table-reproduction/sensitivity-cpu.json)에서 기존 예측의 문항 집합 및 채점 방식 변화 효과를 확인할 수 있다.
+
 Phi-3.5V-Med와 SLAKE 영어 시험 1,061문항으로 VCD·DoLA·OPERA·ARCD·CAST를 비교했다. 최종 ARCD FA2는 CLOSED 72.60, OPEN 41.64, Overall 53.78이며 CAST `visual` · Temporal ON은 72.12, 42.48, 54.10이다. Job 506729·506838·507884의 원본으로 전체 비교 점수를 검증했다.
 
 - [최종 점수·실험 설정·Slurm 실행 및 공식 코드 대비 차이](experiments/cast-table-reproduction/README.md)
 - [검증 기록과 원본 해시](evidence/cast-table-reproduction/summary.json)
 - [실험 진행 기록](docs/EXPERIMENT_LOG.md)
+- [공식 ARCD CLI 재실행](experiments/cast-table-official-arcd/README.md): 공식 커밋 `ddd220d`로 Full 1,061은 CLOSED 72.12, OPEN 42.08, Overall 53.85다. 공개 표본 254는 71.43, 49.15, 59.59다.
 
 아래 내용은 이 브랜치의 기반이 된 이전 CAST 공개 코드 검증 이력이다.
 

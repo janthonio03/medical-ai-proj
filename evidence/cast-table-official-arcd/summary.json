@@ -1,0 +1,112 @@
+{
+  "date_kst": "2026-12-02",
+  "scope": "Official ARCD CLI (unchanged) on Phi-3.5V-Med; SLAKE English test 1,061 and released 254-question sample",
+  "official_commit": "ddd220db3950fa6283c2a0ee4e4d0ae52d618138",
+  "smoke_job": [
+    "509692"
+  ],
+  "dedup_witness_passed": true,
+  "full_jobs": [
+    "509725",
+    "509730",
+    "509735",
+    "509740",
+    "509745",
+    "509750",
+    "509755",
+    "509761",
+    "509766",
+    "509771",
+    "509776",
+    "509782",
+    "509787",
+    "509792",
+    "509797",
+    "509802",
+    "509807",
+    "509812"
+  ],
+  "array_tasks_completed_0_0": 69,
+  "accounting_unconfirmed_shards": [],
+  "sampled_reused_from_full": 237,
+  "results_archive_sha256": "901affe1e7e9fb760bb2c505c6ef8cff9b5a9449d9b892e04464a6ac040c4d3e",
+  "scoring": {
+    "CAST": "CLOSED substring; OPEN reference-token-set recall",
+    "ARCD_public": "case-insensitive whole-answer substring",
+    "official_native": "official evaluator acc field with the reference stored in the official input JSON"
+  },
+  "cohorts": {
+    "full": {
+      "CAST_scoring": {
+        "n": 1061,
+        "n_closed": 416,
+        "n_open": 645,
+        "closed": 72.11538461538461,
+        "open": 42.07649585556562,
+        "overall": 53.85423169353424,
+        "macro": 57.09594023547511
+      },
+      "ARCD_public_string_scoring": {
+        "n": 1061,
+        "n_closed": 416,
+        "n_open": 645,
+        "closed": 72.11538461538461,
+        "open": 33.64341085271318,
+        "overall": 48.72761545711593,
+        "macro": 52.879397734048894
+      },
+      "official_native_accuracy": 48.35061262959472,
+      "paired_with_archived_job_507884": {
+        "n": 1061,
+        "identical_predictions": 957,
+        "equal_conditioning_n": 928,
+        "equal_conditioning_identical_predictions": 928,
+        "CAST_delta_all_paired": {
+          "n": 1061,
+          "n_closed": 416,
+          "n_open": 645,
+          "closed": -0.4807692307692308,
+          "open": 0.43927648578811374,
+          "overall": 0.07854225573358467,
+          "macro": -0.020746372490558523
+        }
+      }
+    },
+    "sampled": {
+      "CAST_scoring": {
+        "n": 254,
+        "n_closed": 119,
+        "n_open": 135,
+        "closed": 71.42857142857143,
+        "open": 49.14991181657848,
+        "overall": 59.587551556055494,
+        "macro": 60.289241622574956
+      },
+      "ARCD_public_string_scoring": {
+        "n": 254,
+        "n_closed": 119,
+        "n_open": 135,
+        "closed": 71.42857142857143,
+        "open": 42.22222222222222,
+        "overall": 55.90551181102362,
+        "macro": 56.82539682539682
+      },
+      "official_native_accuracy": 55.90551181102362,
+      "paired_with_archived_job_507884": {
+        "n": 239,
+        "identical_predictions": 217,
+        "equal_conditioning_n": 211,
+        "equal_conditioning_identical_predictions": 211,
+        "CAST_delta_all_paired": {
+          "n": 239,
+          "n_closed": 113,
+          "n_open": 126,
+          "closed": 0.0,
+          "open": -0.3968253968253968,
+          "overall": -0.20920502092050208,
+          "macro": -0.1984126984126984
+        }
+      }
+    }
+  }
+}

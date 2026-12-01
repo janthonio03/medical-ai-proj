@@ -1,3 +1,9 @@
+## CURRENT — 공식 ARCD B·D 완료, 표본 후속 C·VCD·DoLA·OPERA 대기 (2026-12-02 KST)
+
+- 공식 ARCD CLI의 Full 1,061과 공개 표본 254는 Wave Job `509725`–`509812`로 완료했다. 결과와 재계산 방법은 [공식 ARCD 재실행](../experiments/cast-table-official-arcd/README.md)에 있다.
+- Ariel 실행 위치는 `/nas2/data/janthonio03/maip/cast-rebuild/cast-table-sensitivity-v2-observer-r1`이다. 상태 확인은 `ariel.py status full`, 완료 검증은 `ariel.py verify full`이다.
+- 재개할 작업은 기존 ARCD 표본(C) 43건과 VCD·DoLA·OPERA 표본 추가분이다. 제출 수 한도를 넘지 않도록 배열을 최대 4개 작업으로 나눠 제출한다.
+
 ## CURRENT — STEP84 독립 검토 완료, 공식 SLAKE 비교 종료 (2026-11-22 KST)
 
 Job 498175의 1,061문항·2,122출력과 4 worker 정상 종료를 검증했다. B2 Temporal ON−OFF는 CLOSED +4.33점 [1.46,7.41], OPEN −1.90점 [−4.32,0.61]이다. B2−B1 대비의 각 95% 구간이 0을 포함한다. STEP82 문자열 감사와 STEP83 실제 RoPE 검증을 포함해 기존 비교의 해석을 갱신했다. 현재 범위의 추가 GPU 실행은 필요 없다. 아래 과거 CURRENT는 해당 시점 기록이다. [최종 비교 및 STEP84 검증](STEP84_FINAL_COMPARISON.md)

@@ -1,3 +1,10 @@
+### 공개 표본 민감도 후속 검증
+
+후속 완료 기준은 공개 SLAKE 254건의 기존 예측 통합 및 공식 ARCD Full/Sampled GPU 결과의 입력·실행·점수 확인이다. [검증된 CPU 범위](../evidence/cast-table-reproduction/sensitivity-cpu.json)
+
+- 2026-12-02 상태: 공식 ARCD Full(B)과 공개 표본(D)은 완료·검증했다. [공식 ARCD 재실행](../experiments/cast-table-official-arcd/README.md)
+- 미완료: 기존 ARCD 표본(C) 43건과 VCD·DoLA·OPERA 표본 추가 생성. 전체 후속 검증은 이 실행과 254건 방법별 비교가 끝나야 완료다.
+
 ## CURRENT — STEP84 독립 검토 완료, 공식 SLAKE 비교 종료 (2026-11-22 KST)
 
 Job 498175의 1,061문항·2,122출력과 4 worker 정상 종료를 검증했다. B2 Temporal ON−OFF는 CLOSED +4.33점 [1.46,7.41], OPEN −1.90점 [−4.32,0.61]이다. B2−B1 대비의 각 95% 구간이 0을 포함한다. STEP82 문자열 감사와 STEP83 실제 RoPE 검증을 포함해 기존 비교의 해석을 갱신했다. 현재 범위의 추가 GPU 실행은 필요 없다. 아래 과거 CURRENT는 해당 시점 기록이다. [최종 비교 및 STEP84 검증](STEP84_FINAL_COMPARISON.md)
