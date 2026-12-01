@@ -158,7 +158,10 @@ def wait_wave(wave, plan):
                     if not left or time.monotonic()>=deadline:
                         break
                     for i in left:
-                        os.listdir(ariel.workdir(PHASE,i))
+                        try:
+                            os.listdir(ariel.workdir(PHASE,i))
+                        except FileNotFoundError:
+                            pass
                     time.sleep(RESULT_POLL)
                 require(not left,f'Wave {job} is missing validated results for shards {left}')
                 done = sum(ariel.valid(PHASE,i,s) for i,s in enumerate(plan['shards']))

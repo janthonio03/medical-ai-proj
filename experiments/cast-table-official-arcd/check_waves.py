@@ -65,7 +65,7 @@ def check():
             seen = iter([False,False,True,True,True,True])
             with patch.object(ariel,'accounting',return_value=done_rows), \
                     patch.object(ariel,'valid',side_effect=lambda *a:next(seen,True)), \
-                    patch.object(waves.os,'listdir'), patch.object(waves.time,'sleep') as pause:
+                    patch.object(waves.os,'listdir',side_effect=FileNotFoundError), patch.object(waves.time,'sleep') as pause:
                 waves.wait_wave(receipt,plan)
                 assert pause.call_count==1
             with patch.object(ariel,'accounting',return_value=done_rows), \

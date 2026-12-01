@@ -38,13 +38,13 @@
 | [smoke.py](smoke.py) | smoke 외부 관찰기(FA2·훅·CFG·토큰) | `43889950…757c0e` |
 | [inspect_failed_smoke.py](inspect_failed_smoke.py) | 1차 smoke 실패 원인 대조 | `6b82c183…15c2b3` |
 | [job.sh](job.sh) | Slurm 배열 워커 | `fddcb483…cc85e8` |
-| [submit_arcd_full_waves.py](submit_arcd_full_waves.py) | QoS 제출 수 한도 안에서 최대 4개 shard씩 제출·검증 | `01a53498…2f66af` |
-| [check_waves.py](check_waves.py) | 분할 제출기 모의 회귀 검사 | `2d973c5d…cbbe83` |
+| [submit_arcd_full_waves.py](submit_arcd_full_waves.py) | QoS 제출 수 한도 안에서 최대 4개 shard씩 제출·검증 | `b50a2cb1…eb1f4f` |
+| [check_waves.py](check_waves.py) | 분할 제출기 모의 회귀 검사 | `2408d935…f349ce` |
 | [official_recheck.py](official_recheck.py) | 결과 압축의 원 출력으로 점수 재계산, summary.json 생성 | `241f4849…be4052` |
 
-- 위 소스는 실제 실행에 사용한 버전이다. 앞의 여섯 파일은 실행 패키지 `cast-table-sensitivity-v2-observer-r1.tar.gz`(SHA-256 `1b2ee86653529eb94bb705608a90397590459f9cf236fb278734da916db06aa3`)의 [매니페스트](package-SHA256SUMS)와 일치한다.
+- 위 표의 분할 제출기와 회귀 검사는 수정본이다. 실제 실행 버전은 `submit_arcd_full_waves.py` `01a53498…2f66af`, `check_waves.py` `2d973c5d…cbbe83`이고 커밋 `a697cf4`에 있다. 나머지 소스는 실제 실행에 사용한 버전이다. 앞의 여섯 파일은 실행 패키지 `cast-table-sensitivity-v2-observer-r1.tar.gz`(SHA-256 `1b2ee86653529eb94bb705608a90397590459f9cf236fb278734da916db06aa3`)의 [매니페스트](package-SHA256SUMS)와 일치한다.
 - 공식 ARCD 소스, 모델·LoRA, SLAKE 영상은 저장소에 넣지 않았다. 패키지는 공식 저장소 bundle과 해시로 커밋을 복원하고 Ariel NAS의 모델 파일 해시를 대조한다.
-- 실행 중 분할 제출기는 두 번 멈췄다. Wave `509802` 직후에는 NAS 결과가 로그인 노드에 늦게 보였고, `509812`에서는 결과 폴더가 아직 없었다. 두 경우 모두 Slurm 작업은 정상 종료했고 재시작과 `verify`로 결과를 확인했다. 첫 문제는 실행 중에 고쳤다(위 해시). 두 번째 문제의 수정은 다음 커밋에 있다.
+- 실행 중 분할 제출기는 두 번 멈췄다. Wave `509802` 직후에는 NAS 결과가 로그인 노드에 늦게 보였고, `509812`에서는 결과 폴더가 아직 없었다. 두 경우 모두 Slurm 작업은 정상 종료했고 재시작과 `verify`로 결과를 확인했다. 첫 문제는 실행 중에 고쳤다(위 해시). 두 번째 문제는 결과 폴더가 없을 때도 유예 시간 동안 기다리도록 수정했다. 수정본은 Mac 회귀 검사만 통과했고 Ariel에서는 아직 실행하지 않았다.
 
 ## 결과 재계산
 
